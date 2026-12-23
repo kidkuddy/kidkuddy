@@ -8,7 +8,7 @@ PhD student at École Polytechnique de Tunis, exploring what makes AI agents rel
 
 INSAT grad. Taught DevOps and blockchain, and wrote 30+ CTF challenges.
 
-I like experimenting with coding agent harnesses and control loops. Every time I get [Kami](https://github.com/kidkuddy/kami) just right, I rebuild it.
+I like experimenting with coding agent harnesses and control loops.
 
 ## Usual stack
 
