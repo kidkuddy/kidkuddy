@@ -2,7 +2,7 @@
 
 Niemand online, sometimes kidkuddy.
 
-Product engineer at [Callab](https://callab.ai). Mostly backend, voice AI and developer tooling.
+Product engineer with 3+ years of professional experience. Currently working on voice AI, backend systems and developer tooling at [Callab](https://callab.ai).
 
 PhD student at École Polytechnique de Tunis, exploring what makes AI agents reliable.
 
@@ -16,6 +16,7 @@ Mostly Go, with TypeScript and SQL. PostgreSQL, Redis and SQLite for storage. Ku
 
 ## Things I’ve built
 
+- [Kami](https://github.com/kidkuddy/kami) runs coding agents locally and pauses when a decision needs me.
 - [Power](https://github.com/kidkuddy/power) is my own Slack bot. She asks me the questions Kami can’t answer on its own.
 - [Memento](https://github.com/kidkuddy/memento) gives my agents a shared memory backed by Git and SQLite.
 - [Tim](https://github.com/kidkuddy/tim) queues builds when my coding agents collectively forget how much RAM my Mac has.
